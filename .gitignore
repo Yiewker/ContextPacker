@@ -71,3 +71,6 @@ Thumbs.db
 test_output.*
 cli_test.*
 self_test.*
+
+# Keep the executable for release
+!dist/ContextPacker.exe
