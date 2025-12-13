@@ -1,0 +1,1866 @@
+This file is a merged representation of the entire codebase, combined into a single document by Repomix.
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of the entire repository's contents.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+</file_summary>
+
+<directory_structure>
+.gitignore
+build.bat
+context_packer/__init__.py
+context_packer/merger.py
+context_packer/scanner.py
+deploy.bat
+DEPLOYMENT_CHECKLIST.md
+GITHUB_SETUP.md
+gui.py
+icon.png
+LICENSE
+main.py
+prompt/使用方法.md
+prompt/prompt1 for Gemini.md
+prompt/prompt2 for Augment.md
+prompt/prompt3 for Augment.md
+README.md
+release_notes.md
+requirements.txt
+setup_github.md
+test_data/readme.md
+test_data/sample.py
+test_data/subdir/config.json
+tests/__init__.py
+tests/test_logic.py
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path="DEPLOYMENT_CHECKLIST.md">
+# 🚀 ContextPacker 部署检查清单
+
+## ✅ 准备工作完成状态
+
+### 代码和文档
+- [x] 完整的源代码实现
+- [x] GUI 和 CLI 双界面支持
+- [x] 全面的单元测试 (7个测试用例全部通过)
+- [x] 详细的 README.md 文档
+- [x] MIT 许可证文件
+- [x] 发布说明 (release_notes.md)
+- [x] GitHub 设置指南
+
+### 构建和打包
+- [x] 可执行文件构建成功 (ContextPacker.exe, ~47MB)
+- [x] PyInstaller 配置正确
+- [x] 应用程序图标集成
+- [x] 构建脚本 (build.bat)
+
+### Git 和版本控制
+- [x] Git 仓库初始化
+- [x] .gitignore 配置
+- [x] 初始提交完成
+- [x] v1.0.0 标签创建
+- [x] 代理配置 (Clash 7890端口)
+
+## 📋 接下来需要手动完成的步骤
+
+### 1. 在 GitHub 上创建仓库
+- [ ] 访问 https://github.com/yiewker
+- [ ] 点击 "New repository"
+- [ ] 仓库名：`ContextPacker`
+- [ ] 描述：`A powerful file merging tool for LLM context preparation with GUI and CLI support`
+- [ ] 设置为 Public
+- [ ] **不要**添加 README、.gitignore 或 LICENSE
+- [ ] 点击 "Create repository"
+
+### 2. 推送代码到 GitHub
+```bash
+# 在 ContextPacker 目录中运行：
+git push -u origin main
+git push origin v1.0.0
+```
+
+### 3. 创建 Release
+- [ ] 在仓库页面点击 "Releases"
+- [ ] 点击 "Create a new release"
+- [ ] 选择标签：`v1.0.0`
+- [ ] 标题：`ContextPacker v1.0.0 - Initial Release`
+- [ ] 描述：复制 `release_notes.md` 的内容
+- [ ] 上传文件：`dist/ContextPacker.exe`
+- [ ] 点击 "Publish release"
+
+## 🔍 验证清单
+
+### 发布后验证
+- [ ] 仓库主页正确显示 README
+- [ ] Release 页面可以访问
+- [ ] ContextPacker.exe 可以下载
+- [ ] 下载的文件可以正常运行
+- [ ] 所有链接和文档正确
+
+### 功能测试
+- [ ] GUI 模式启动正常
+- [ ] CLI 模式工作正常
+- [ ] 文件扫描功能正确
+- [ ] 三种输出格式都能生成
+- [ ] 错误处理正常
+
+## 📊 项目统计
+
+- **总代码行数**: ~990 行
+- **文件数量**: 15 个源文件
+- **测试覆盖**: 7 个测试用例
+- **支持文件类型**: 30+ 种
+- **可执行文件大小**: ~47MB
+- **开发时间**: 完整的两阶段开发
+
+## 🎯 发布目标
+
+- [x] 创建功能完整的文件合并工具
+- [x] 提供现代化的用户界面
+- [x] 支持多种输出格式
+- [x] 确保代码质量和测试覆盖
+- [x] 生成独立的可执行文件
+- [ ] 在 GitHub 上公开发布
+- [ ] 提供完整的用户文档
+
+## 🚀 发布后计划
+
+### 短期目标
+- 收集用户反馈
+- 修复可能的 bug
+- 优化性能和用户体验
+
+### 长期目标
+- 添加更多文件类型支持
+- 实现文件过滤功能
+- 添加配置文件支持
+- 考虑跨平台支持 (macOS, Linux)
+
+---
+
+**当前状态**: 准备就绪，等待 GitHub 仓库创建和发布 🚀
+</file>
+
+<file path="prompt/使用方法.md">
+python main.py J:\Users\ccd\Desktop\cp --output projects.md --format md
+</file>
+
+<file path="prompt/prompt1 for Gemini.md">
+我要写一个工具，要交给augment code来写，它是一个vscode插件，能自己写还能调试测试代码，生成和操控文件，底层是接入了claude4
+你现在的目的是理解我的需求并根据需求给我写prompt
+我把prompt丢给这个agent他就开始一步步吭哧吭哧写代码并进行构建了，注意，你不要写代码，你只需要理解和表达。
+
+我的需求是：
+我经常要把很多个文件上传给Gemini看，但是Gemini一次只能上传十个文件，
+为了突破这个限制，我要做一个合并器，只要把一个文件夹丢进去，它会自动把里面的文件合并（打包）成一个，但还是保持结构性，并不是压缩包。
+这里的文件可以是在内部文件夹里面，合并器能自己找到。
+文件需要是文字性文件，例如ini txt md java py c pom xml json等等
+还有合并信息，例如合并前的文件的相对路径和文件名，这个可以体现在最终合并的文件里面
+最后的合并文件格式可以是json或md或txt，用户可以自己图形界面选择，也可以用命令
+这个合并器是一个比较现代化的图形界面（什么叫古代，例如tkinter这个就挺古代的，不喜欢）
+并且有编译合一版本（可以自己独立运行），还能在cmd里面用命令行指令来运作它，还有--help
+有文档。
+你的prompt不要一步到位，要指挥它一步步完成这些开发工作，并伴随测试，打包
+对了你还要给这个项目取一些名字供我来挑选
+
+然后说出你对这个项目的理解，我们来“对齐”一下需求，对齐后，我让你写prompt你再写
+</file>
+
+<file path="prompt/prompt2 for Augment.md">
+以下我给你5个prompt（有序），你要按照里面的指示，按顺序构建本项目。
+记得跟我说中文
+
+全局上下文条件：{
+   本机部署了clash for windows，端口7890，不翻墙你是连不上外网的
+   本机的系统盘是J盘而不是传统的C
+   本机有python3、java、node等等工具，具体版本你需要用到的时候自己探索
+}
+
+本项目的概览如下：{
+   您希望创建一个名为【ContextPacker 】的桌面应用程序，其核心目标是解决向大语言模型（如Gemini）提交多个文件时存在的数量限制问题。
+
+这个工具的核心功能、特性和交付标准如下：
+
+核心功能：文件合并
+
+输入：用户指定一个文件夹。
+
+处理：程序会自动递归地遍历该文件夹及其所有子文件夹，寻找所有文本类型的文件。
+
+文件类型支持：能智能识别并处理常见的代码和文本文档，如 .txt, .md, .py, .java, .js, .json, .xml, .ini, .c, .cpp, .pom 等。
+
+输出：生成一个单一的、结构化的文本文件，而非压缩包。
+
+结构化体现：在最终的合并文件中，每个原始文件的内容都会被清晰地标记出来，并附带其元信息，例如它在原始文件夹中的相对路径和文件名，确保上下文不会丢失。
+
+用户界面与交互
+
+图形界面 (GUI)：拥有一个现代化的、用户友好的图形界面（例如使用 PyQt, Electron, Tauri 等技术，而不是传统的 Tkinter），让用户可以通过点击来选择文件夹、设置输出格式和执行合并。
+
+命令行界面 (CLI)：同时支持在命令行（CMD, Terminal）中运行。这意味着它需要能解析命令行参数，例如指定输入文件夹、输出文件路径、输出格式等，并且必须包含一个标准的 --help 命令来显示使用说明。
+
+输出格式
+
+用户可以灵活选择最终合并文件的格式，至少支持 JSON、Markdown (.md) 和纯文本 (.txt) 三种。
+
+Markdown 格式可能最适合人类阅读，可以用标题和代码块来组织。
+
+JSON 格式则更便于其他程序进行解析和处理。
+
+打包与分发
+
+最终产品需要是一个独立的、可执行的文件（例如 Windows下的 .exe 或 macOS下的 .app），用户下载后无需安装复杂的依赖环境（如Python解释器）即可直接运行。这通常被称为“编译合一”或“打包”。
+
+文档
+
+项目需要配备清晰的文档（例如一个 README.md 文件），说明如何安装、如何通过GUI和CLI使用这个工具，以及各个参数的含义。
+}
+
+接下来你按照要求去做吧！
+
+Prompt 1: 项目初始化与技术栈选择
+Initialize a new project named "ContextPacker".
+
+The primary language will be Python 3. For the command-line interface, we will use the "Click" library, as it's modern and powerful.
+
+Please perform the following initial setup:
+
+1. Create a root directory named `context-packer`.
+2. Inside `context-packer`, create the following structure:
+   - A `context_packer/` subdirectory for the main application source code.
+   - A `tests/` subdirectory for unit tests.
+   - A `main.py` file in the root, which will serve as the entry point for the CLI application.
+   - A basic `README.md` file with the project title "# ContextPacker".
+   - A `requirements.txt` file listing the initial dependency: `click`.
+3. Inside the `context_packer/` subdirectory, create an empty `__init__.py` file to mark it as a Python package.
+
+Confirm when the project structure is created.
+
+Prompt 2: 实现核心文件扫描逻辑
+Now, let's implement the core file scanning logic.
+
+1. Create a new file: `context_packer/scanner.py`.
+2. In this file, define a function `scan_files(directory_path: str) -> list[str]`.
+3. This function should:
+   - Accept a directory path as input.
+   - Define a list of common text/code file extensions to look for, for example: `.txt`, `.md`, `.py`, `.java`, `.js`, `.json`, `.xml`, `.ini`, `.c`, `.cpp`, `.h`, `.pom`, `.sh`, `.yml`, `.yaml`, `.html`, `.css`.
+   - Recursively walk through the given directory and all its subdirectories.
+   - Collect the full paths of all files that match the defined extensions.
+   - Handle potential errors, such as the directory not existing (it should raise a `FileNotFoundError`).
+   - Return a sorted list of the collected file paths.
+
+Prompt 3: 实现文件合并逻辑
+Next, we'll create the logic to merge the content of the scanned files into different formats.
+
+1. Create a new file: `context_packer/merger.py`.
+2. In this file, define a function `merge_files(file_paths: list[str], output_format: str, base_dir: str) -> str`.
+3. This function should:
+   - Iterate through the list of `file_paths`.
+   - For each file, read its content. Handle potential `UnicodeDecodeError` by trying 'utf-8' and falling back to 'latin-1' with a warning.
+   - Calculate the relative path of each file with respect to the `base_dir`. This is crucial for context.
+   - Based on the `output_format` ('md', 'txt', or 'json'), format the combined output:
+     - If 'md': Create a Markdown string. For each file, use a level-2 heading for the relative path (e.g., `## src/main.py`) followed by its content in a fenced code block.
+     - If 'txt': Create a plain text string. For each file, use a clear separator like `--- FILE: src/main.py ---` followed by its content and a couple of newlines.
+     - If 'json': Create a JSON string representing a list of objects. Each object should have two keys: `"path"` (the relative file path) and `"content"` (the file's content).
+   - Return the final formatted string.
+
+Prompt 4: 构建命令行界面 (CLI)
+Let's wire everything together in `main.py` using the Click library to create our CLI.
+
+1. Open `main.py`.
+2. Import the `click` library, and the `scan_files` and `merge_files` functions you created.
+3. Create a main CLI function using `click.command()` and `click.option()` decorators.
+4. Define the following command-line options:
+   - An argument `input_dir` for the input directory path (this is required).
+   - An option `--output` or `-o` for the output file name. Default it to 'context_package.txt'.
+   - An option `--format` or `-f` to specify the output format. It should be a choice between 'md', 'txt', and 'json', with 'md' as the default.
+5. In the function body:
+   - Call `scan_files` with the `input_dir`.
+   - Call `merge_files` with the result from the scanner, the chosen format, and the `input_dir` as the base directory.
+   - Write the merged content to the specified output file.
+   - Print a success message to the console, like "Successfully packed X files into output.txt".
+   - Ensure the standard `--help` functionality works correctly.
+
+Prompt 5: 编写单元测试
+To ensure our core logic is robust, please write unit tests.
+
+1. In the `tests/` directory, create a `test_logic.py` file.
+2. Use Python's built-in `unittest` module or `pytest` if you prefer.
+3. Create a temporary directory structure for testing purposes. It should contain:
+   - A few text files at the top level (e.g., `a.txt`, `b.py`).
+   - A subdirectory with more files inside (`subdir/c.md`).
+   - A file with an unsupported extension that should be ignored (`image.jpg`).
+   - An empty file.
+4. Write test cases for `scanner.py`:
+   - Test that it correctly finds all target files recursively.
+   - Test that it ignores unsupported file types.
+   - Test its behavior with an empty directory.
+   - Test that it raises `FileNotFoundError` for an invalid path.
+5. Write test cases for `merger.py`:
+   - For each output format ('md', 'txt', 'json'), test that the output string is structured exactly as expected.
+
+Run the tests and confirm they all pass.
+
+第二阶段还有构建图形界面的prompt，我待会会发给你，你先不要管图形部分吧
+</file>
+
+<file path="prompt/prompt3 for Augment.md">
+以下是第二阶段的prompt：
+{
+    第二阶段：构建图形用户界面 (GUI)
+Prompt 6: GUI 框架搭建与依赖添加
+The command-line tool is complete and tested. Now, we will build a graphical user interface (GUI) for it.
+
+1.  **Update Dependencies**: Add `PySide6` to the `requirements.txt` file. The file should now contain `click` and `PySide6`.
+2.  **Create GUI Entry Point**: Create a new file in the project root named `gui.py`.
+3.  **Basic Window Setup**: In `gui.py`, write the initial boilerplate code for a PySide6 application. This includes:
+    - Importing necessary modules (`sys`, `QApplication`, `QMainWindow`, `QWidget`).
+    - Creating a main window class, e.g., `class MainWindow(QMainWindow)`.
+    - Setting up the main application loop (`if __name__ == "__main__":`).
+    - The window should have a title "ContextPacker" and a reasonable default size, like 600x400 pixels.
+
+This prompt sets the stage for adding UI elements.
+Prompt 7: 设计和实现 UI 布局
+Now, let's design and implement the user interface layout within the `MainWindow` class created in `gui.py`.
+
+1.  **Create Widgets**: Instantiate all the necessary UI widgets in the `__init__` method of your `MainWindow` class. We need:
+    - A "Select Folder" button (`QPushButton`).
+    - A label (`QLabel`) to display the path of the selected folder. Initialize it with "No folder selected."
+    - A group of radio buttons (`QRadioButton`) or a combo box (`QComboBox`) for selecting the output format ("Markdown", "Text", "JSON"). Let's use radio buttons, with "Markdown" selected by default.
+    - A main "Pack Files" button (`QPushButton`).
+    - A text box (`QTextEdit` or `QPlainTextEdit`) to act as a log/status display area. Set it to be read-only.
+2.  **Arrange Layout**: Use layout managers (`QVBoxLayout` and `QHBoxLayout`) to arrange these widgets logically. A good structure would be:
+    - A horizontal layout for the "Select Folder" button and the folder path label.
+    - A horizontal layout for the format selection radio buttons.
+    - The "Pack Files" button below these.
+    - The read-only text box at the bottom, taking up the most space.
+    - Set this main layout on a central widget.
+
+Do not implement any functionality yet. The goal is just to have a static, visible UI.
+Prompt 8: 连接 UI 事件与核心逻辑
+The UI layout is done. Now, let's connect the user's actions to our core logic from `context_packer`.
+
+1.  **Import Core Logic**: In `gui.py`, import the `scan_files` and `merge_files` functions. Also import `QFileDialog` from PySide6.
+2.  **Implement "Select Folder"**: Create a method in `MainWindow` (e.g., `select_folder`).
+    - Connect the "Select Folder" button's `clicked` signal to this method.
+    - Inside the method, use `QFileDialog.getExistingDirectory()` to open a folder selection dialog.
+    - If a folder is selected, update the folder path label with the chosen path.
+3.  **Implement "Pack Files"**: Create a main processing method (e.g., `pack_files`).
+    - Connect the "Pack Files" button's `clicked` signal to this method.
+    - Inside this method:
+        a. Check which format radio button is selected.
+        b. Check if a folder has been selected. If not, show an error message in the log area and return.
+        c. Use `QFileDialog.getSaveFileName()` to prompt the user for a location to save the output file. If the user cancels, return.
+        d. Call `scan_files()` and `merge_files()` with the correct parameters.
+        e. Write the result to the chosen output file.
+        f. Display a success message (e.g., "Successfully packed X files into [filename]") in the log area.
+        g. Wrap the core logic call in a `try...except` block to catch any errors (like `FileNotFoundError`) and display them in the log area.
+Prompt 9: 提升用户体验 - 使用线程处理耗时任务
+The current implementation will freeze the GUI if packing a large number of files. We must fix this by running the packing process in a separate worker thread.
+
+1.  **Create Worker Thread**: In `gui.py`, define a new class `PackerWorker` that inherits from `QThread`.
+    - It needs custom signals to communicate back to the main thread: `progress(str)`, `finished(str)`, and `error(str)`.
+    - Its `__init__` should accept the parameters needed for packing (input dir, output file, format).
+    - The core packing logic (calling `scan_files`, `merge_files`, and writing the file) should be moved into the worker's `run()` method.
+    - Emit signals at appropriate times: `progress` for status updates, `error` if something goes wrong, and `finished` on success.
+2.  **Modify `MainWindow`**:
+    - In `MainWindow`, modify the `pack_files` method. Instead of running the logic directly, it should now:
+        a. Instantiate `PackerWorker` with the required parameters.
+        b. Connect the worker's `finished`, `error`, and `progress` signals to methods in `MainWindow` that update the log area.
+        c. Disable the "Pack Files" button to prevent multiple clicks while a task is running. A good place to re-enable it is in the method connected to the `finished` signal.
+        d. Start the worker thread using `worker.start()`.
+    - Keep a reference to the worker object to prevent it from being garbage collected.
+Prompt 10: 最终润色与打包准备
+The application is now fully functional and responsive. Let's add the final touches and prepare for packaging.
+
+1.  **Application Icon**:
+    - Find or create a simple icon for the application (e.g., a `.png` or `.ico` file). Let's assume you've created one named `icon.png` in the root directory.
+    - In `gui.py`, use `QIcon` to set this as the window icon.
+2.  **Executable Script**:
+    - Modify the `main.py` file. It should now be able to launch either the CLI or the GUI.
+    - Use `if __name__ == "__main__":` to check how the script is run. Add a simple argument check: if a command like `--gui` is passed (or no arguments at all), launch the GUI application from `gui.py`. Otherwise, proceed with the existing Click CLI logic.
+3.  **Packaging Tool Setup**:
+    - Add `pyinstaller` to your `requirements.txt`.
+    - Write down the `pyinstaller` command needed to build the application into a single executable file. The command should:
+        - Target `main.py`.
+        - Be a one-file build (`--onefile`).
+        - Be a windowed application (`--windowed`) to hide the console when running the GUI.
+        - Include the icon file (`--icon=icon.png`).
+        - Name the executable `ContextPacker.exe`.
+    - Add these instructions to the `README.md` under a new "Building from Source" section.
+
+After this step, the project is feature-complete and ready for distribution.
+
+}
+按照要求做即可
+</file>
+
+<file path="build.bat">
+@echo off
+echo 正在构建 ContextPacker...
+echo.
+
+echo 1. 清理之前的构建文件...
+if exist build rmdir /s /q build
+if exist dist rmdir /s /q dist
+if exist ContextPacker.spec del ContextPacker.spec
+
+echo 2. 运行单元测试...
+python -m unittest tests.test_logic -v
+if %errorlevel% neq 0 (
+    echo 测试失败，停止构建
+    pause
+    exit /b 1
+)
+
+echo.
+echo 3. 开始打包...
+pyinstaller --onefile --windowed --icon=icon.png --name=ContextPacker main.py
+
+if %errorlevel% eq 0 (
+    echo.
+    echo 构建成功！
+    echo 可执行文件位于: dist\ContextPacker.exe
+    echo.
+    pause
+) else (
+    echo.
+    echo 构建失败！
+    pause
+    exit /b 1
+)
+</file>
+
+<file path="context_packer/__init__.py">
+# ContextPacker - 文件合并工具
+# 用于将多个文件合并成单一结构化文本文件的工具
+</file>
+
+<file path="context_packer/merger.py">
+"""
+文件合并模块
+负责将多个文件的内容合并成不同格式的输出
+"""
+
+import os
+import json
+from typing import List
+
+
+def merge_files(file_paths: List[str], output_format: str, base_dir: str) -> str:
+    """
+    将多个文件合并成指定格式的字符串
+    
+    Args:
+        file_paths: 要合并的文件路径列表
+        output_format: 输出格式 ('md', 'txt', 'json')
+        base_dir: 基础目录，用于计算相对路径
+        
+    Returns:
+        合并后的格式化字符串
+    """
+    if output_format not in ['md', 'txt', 'json']:
+        raise ValueError(f"不支持的输出格式: {output_format}")
+    
+    merged_data = []
+    
+    for file_path in file_paths:
+        try:
+            # 尝试读取文件内容
+            content = None
+            try:
+                with open(file_path, 'r', encoding='utf-8') as f:
+                    content = f.read()
+            except UnicodeDecodeError:
+                print(f"警告: 无法使用UTF-8编码读取 {file_path}，尝试使用latin-1编码")
+                with open(file_path, 'r', encoding='latin-1') as f:
+                    content = f.read()
+            
+            # 计算相对路径
+            relative_path = os.path.relpath(file_path, base_dir)
+            # 统一使用正斜杠作为路径分隔符
+            relative_path = relative_path.replace('\\', '/')
+            
+            merged_data.append({
+                'path': relative_path,
+                'content': content
+            })
+            
+        except Exception as e:
+            print(f"警告: 无法读取文件 {file_path}: {e}")
+            continue
+    
+    # 根据输出格式生成最终字符串
+    if output_format == 'md':
+        return _generate_markdown(merged_data)
+    elif output_format == 'txt':
+        return _generate_text(merged_data)
+    elif output_format == 'json':
+        return _generate_json(merged_data)
+
+
+def _generate_markdown(data: List[dict]) -> str:
+    """生成Markdown格式的输出"""
+    lines = ["# ContextPacker 文件合并结果\n"]
+    
+    for item in data:
+        lines.append(f"## {item['path']}\n")
+        
+        # 根据文件扩展名确定代码块语言
+        _, ext = os.path.splitext(item['path'])
+        lang = _get_language_from_extension(ext)
+        
+        lines.append(f"```{lang}")
+        lines.append(item['content'])
+        lines.append("```\n")
+    
+    return '\n'.join(lines)
+
+
+def _generate_text(data: List[dict]) -> str:
+    """生成纯文本格式的输出"""
+    lines = ["ContextPacker 文件合并结果", "=" * 50, ""]
+    
+    for item in data:
+        lines.append(f"--- FILE: {item['path']} ---")
+        lines.append(item['content'])
+        lines.append("")  # 空行分隔
+    
+    return '\n'.join(lines)
+
+
+def _generate_json(data: List[dict]) -> str:
+    """生成JSON格式的输出"""
+    return json.dumps(data, ensure_ascii=False, indent=2)
+
+
+def _get_language_from_extension(ext: str) -> str:
+    """根据文件扩展名返回代码块语言标识"""
+    ext = ext.lower()
+    language_map = {
+        '.py': 'python',
+        '.js': 'javascript',
+        '.ts': 'typescript',
+        '.java': 'java',
+        '.c': 'c',
+        '.cpp': 'cpp',
+        '.h': 'c',
+        '.html': 'html',
+        '.css': 'css',
+        '.json': 'json',
+        '.xml': 'xml',
+        '.yml': 'yaml',
+        '.yaml': 'yaml',
+        '.sh': 'bash',
+        '.md': 'markdown',
+        '.sql': 'sql',
+        '.go': 'go',
+        '.rs': 'rust',
+        '.php': 'php',
+        '.rb': 'ruby'
+    }
+    return language_map.get(ext, 'text')
+</file>
+
+<file path="context_packer/scanner.py">
+"""
+文件扫描模块
+负责递归扫描目录并找到所有支持的文本/代码文件
+"""
+
+import os
+from typing import List
+
+
+def scan_files(directory_path: str) -> List[str]:
+    """
+    递归扫描指定目录，找到所有支持的文本/代码文件
+    
+    Args:
+        directory_path: 要扫描的目录路径
+        
+    Returns:
+        排序后的文件路径列表
+        
+    Raises:
+        FileNotFoundError: 当指定的目录不存在时
+    """
+    # 检查目录是否存在
+    if not os.path.exists(directory_path):
+        raise FileNotFoundError(f"目录不存在: {directory_path}")
+    
+    if not os.path.isdir(directory_path):
+        raise FileNotFoundError(f"指定路径不是目录: {directory_path}")
+    
+    # 定义支持的文件扩展名
+    supported_extensions = {
+        '.txt', '.md', '.py', '.java', '.js', '.json', '.xml', '.ini',
+        '.c', '.cpp', '.h', '.pom', '.sh', '.yml', '.yaml', '.html', '.css',
+        '.ts', '.jsx', '.tsx', '.go', '.rs', '.php', '.rb', '.swift',
+        '.kt', '.scala', '.clj', '.hs', '.ml', '.r', '.sql', '.dockerfile',
+        '.gitignore', '.gitattributes', '.editorconfig', '.env'
+    }
+    
+    collected_files = []
+    
+    try:
+        # 递归遍历目录
+        for root, dirs, files in os.walk(directory_path):
+            for file in files:
+                file_path = os.path.join(root, file)
+                
+                # 获取文件扩展名（转为小写）
+                _, ext = os.path.splitext(file)
+                ext = ext.lower()
+                
+                # 检查是否为支持的文件类型
+                if ext in supported_extensions:
+                    collected_files.append(file_path)
+                # 特殊处理没有扩展名但可能是文本文件的情况
+                elif not ext and file.lower() in ['readme', 'license', 'changelog', 'makefile']:
+                    collected_files.append(file_path)
+    
+    except PermissionError as e:
+        print(f"警告: 无法访问某些文件或目录: {e}")
+    except Exception as e:
+        print(f"扫描过程中发生错误: {e}")
+    
+    # 返回排序后的文件列表
+    return sorted(collected_files)
+</file>
+
+<file path="deploy.bat">
+@echo off
+echo ContextPacker 部署脚本
+echo =====================
+echo.
+
+echo 检查 Git 状态...
+git status --porcelain
+if %errorlevel% neq 0 (
+    echo Git 仓库状态检查失败
+    pause
+    exit /b 1
+)
+
+echo.
+echo 推送代码到 GitHub...
+git push origin main
+if %errorlevel% neq 0 (
+    echo 推送失败，请检查网络连接和 GitHub 仓库设置
+    pause
+    exit /b 1
+)
+
+echo.
+echo 推送标签到 GitHub...
+git push origin v1.0.0
+if %errorlevel% neq 0 (
+    echo 标签推送失败
+    pause
+    exit /b 1
+)
+
+echo.
+echo ✅ 代码和标签已成功推送到 GitHub!
+echo.
+echo 接下来请手动完成以下步骤：
+echo 1. 访问 https://github.com/yiewker/ContextPacker
+echo 2. 点击 "Releases" 然后 "Create a new release"
+echo 3. 选择标签 "v1.0.0"
+echo 4. 标题设置为: "ContextPacker v1.0.0 - Initial Release"
+echo 5. 复制 release_notes.md 的内容到描述框
+echo 6. 上传 dist\ContextPacker.exe 文件
+echo 7. 点击 "Publish release"
+echo.
+pause
+</file>
+
+<file path="GITHUB_SETUP.md">
+# 🚀 GitHub 仓库创建和发布指南
+
+## 第一步：在 GitHub 上创建仓库
+
+1. **访问 GitHub**
+   - 打开浏览器，访问：https://github.com/yiewker
+   - 确保你已经登录到你的 GitHub 账户
+
+2. **创建新仓库**
+   - 点击绿色的 "New" 按钮或者 "+" 号选择 "New repository"
+   - 仓库名称填写：`ContextPacker`
+   - 描述填写：`A powerful file merging tool for LLM context preparation with GUI and CLI support`
+   - 选择 "Public" (公开仓库)
+   - **重要：不要勾选任何初始化选项**（不要添加 README、.gitignore 或 LICENSE）
+   - 点击 "Create repository"
+
+## 第二步：推送本地代码
+
+创建仓库后，在 ContextPacker 目录中运行：
+
+```bash
+# 推送主分支
+git push -u origin main
+
+# 推送标签
+git push origin v1.0.0
+```
+
+如果遇到网络问题，确保 Clash 代理正在运行（端口 7890）。
+
+## 第三步：创建 Release
+
+### 方法 A：通过 GitHub 网页界面（推荐）
+
+1. **进入 Releases 页面**
+   - 在你的仓库页面，点击右侧的 "Releases"
+   - 点击 "Create a new release"
+
+2. **填写 Release 信息**
+   - **Choose a tag**: 选择 `v1.0.0`（应该已经存在）
+   - **Release title**: `ContextPacker v1.0.0 - Initial Release`
+   - **Description**: 复制粘贴 `release_notes.md` 文件的全部内容
+
+3. **上传可执行文件**
+   - 在 "Attach binaries" 区域，点击 "choose your files"
+   - 选择并上传 `dist/ContextPacker.exe` 文件
+
+4. **发布**
+   - 确认所有信息正确
+   - 点击 "Publish release"
+
+### 方法 B：使用命令行（需要 GitHub CLI）
+
+如果你安装了 GitHub CLI：
+
+```bash
+# 创建 release 并上传文件
+gh release create v1.0.0 dist/ContextPacker.exe \
+  --title "ContextPacker v1.0.0 - Initial Release" \
+  --notes-file release_notes.md
+```
+
+## 第四步：验证发布
+
+1. **检查 Release 页面**
+   - 访问：https://github.com/yiewker/ContextPacker/releases
+   - 确认 v1.0.0 release 已正确显示
+
+2. **测试下载**
+   - 下载 ContextPacker.exe 文件
+   - 运行测试，确保功能正常
+
+3. **检查仓库主页**
+   - 确认 README.md 正确显示
+   - 检查所有链接和描述
+
+## 故障排除
+
+### 推送失败
+- 确保 Clash 代理正在运行
+- 检查 Git 代理设置：
+  ```bash
+  git config --global --get http.proxy
+  git config --global --get https.proxy
+  ```
+
+### 仓库不存在错误
+- 确认已在 GitHub 上创建了 ContextPacker 仓库
+- 检查仓库名称拼写是否正确
+
+### 文件上传失败
+- 确认文件大小不超过 100MB（当前约 47MB，正常）
+- 尝试刷新页面重新上传
+
+## 成功标志
+
+当一切完成后，你应该能看到：
+- ✅ GitHub 仓库：https://github.com/yiewker/ContextPacker
+- ✅ Release 页面：https://github.com/yiewker/ContextPacker/releases/tag/v1.0.0
+- ✅ 可下载的 ContextPacker.exe 文件
+- ✅ 完整的项目文档和说明
+
+## 下一步
+
+发布完成后，你可以：
+1. 在社交媒体或技术社区分享你的项目
+2. 收集用户反馈和建议
+3. 规划下一个版本的功能
+4. 考虑添加更多文档或示例
+
+---
+
+**需要帮助？** 如果在任何步骤遇到问题，请检查 GitHub 的官方文档或联系技术支持。
+</file>
+
+<file path="gui.py">
+#!/usr/bin/env python3
+"""
+ContextPacker GUI - 图形用户界面
+使用PySide6构建的现代化桌面应用程序
+"""
+
+import sys
+import os
+from PySide6.QtWidgets import (QApplication, QMainWindow, QWidget, QVBoxLayout,
+                               QHBoxLayout, QPushButton, QLabel, QRadioButton,
+                               QTextEdit, QButtonGroup, QFileDialog, QMessageBox)
+from PySide6.QtCore import Qt, QThread, Signal
+from PySide6.QtGui import QIcon
+from context_packer.scanner import scan_files
+from context_packer.merger import merge_files
+
+
+class PackerWorker(QThread):
+    """文件打包工作线程"""
+
+    # 定义信号
+    progress = Signal(str)  # 进度信息
+    finished = Signal(str)  # 完成信息
+    error = Signal(str)     # 错误信息
+
+    def __init__(self, input_dir, output_file, output_format):
+        super().__init__()
+        self.input_dir = input_dir
+        self.output_file = output_file
+        self.output_format = output_format
+
+    def run(self):
+        """在后台线程中执行打包任务"""
+        try:
+            self.progress.emit("开始扫描文件...")
+
+            # 扫描文件
+            file_paths = scan_files(self.input_dir)
+
+            if not file_paths:
+                self.error.emit("在指定目录中没有找到任何支持的文件")
+                return
+
+            self.progress.emit(f"找到 {len(file_paths)} 个文件，开始合并...")
+
+            # 合并文件
+            merged_content = merge_files(file_paths, self.output_format, self.input_dir)
+
+            self.progress.emit("正在写入文件...")
+
+            # 写入文件
+            with open(self.output_file, 'w', encoding='utf-8') as f:
+                f.write(merged_content)
+
+            self.finished.emit(f"成功! 已将 {len(file_paths)} 个文件打包到: {self.output_file}")
+
+        except Exception as e:
+            self.error.emit(f"打包过程中发生错误: {str(e)}")
+
+
+class MainWindow(QMainWindow):
+    """ContextPacker主窗口"""
+
+    def __init__(self):
+        super().__init__()
+        self.selected_folder = None
+        self.worker = None
+        self.init_ui()
+
+    def init_ui(self):
+        """初始化用户界面"""
+        # 设置窗口标题和大小
+        self.setWindowTitle("ContextPacker")
+        self.setGeometry(100, 100, 600, 500)
+
+        # 设置窗口图标
+        if os.path.exists('icon.png'):
+            self.setWindowIcon(QIcon('icon.png'))
+
+        # 创建中央部件
+        central_widget = QWidget()
+        self.setCentralWidget(central_widget)
+
+        # 创建主布局
+        main_layout = QVBoxLayout()
+        central_widget.setLayout(main_layout)
+
+        # 1. 文件夹选择区域
+        folder_layout = QHBoxLayout()
+        self.select_folder_btn = QPushButton("选择文件夹")
+        self.folder_label = QLabel("未选择文件夹")
+        self.folder_label.setStyleSheet("color: gray; font-style: italic;")
+
+        folder_layout.addWidget(self.select_folder_btn)
+        folder_layout.addWidget(self.folder_label, 1)  # 1表示拉伸因子
+        main_layout.addLayout(folder_layout)
+
+        # 2. 输出格式选择区域
+        format_layout = QHBoxLayout()
+        format_label = QLabel("输出格式:")
+
+        # 创建单选按钮组
+        self.format_group = QButtonGroup()
+        self.md_radio = QRadioButton("Markdown (.md)")
+        self.txt_radio = QRadioButton("纯文本 (.txt)")
+        self.json_radio = QRadioButton("JSON (.json)")
+
+        # 默认选择Markdown
+        self.md_radio.setChecked(True)
+
+        # 添加到按钮组
+        self.format_group.addButton(self.md_radio, 0)
+        self.format_group.addButton(self.txt_radio, 1)
+        self.format_group.addButton(self.json_radio, 2)
+
+        format_layout.addWidget(format_label)
+        format_layout.addWidget(self.md_radio)
+        format_layout.addWidget(self.txt_radio)
+        format_layout.addWidget(self.json_radio)
+        format_layout.addStretch()  # 添加弹性空间
+        main_layout.addLayout(format_layout)
+
+        # 3. 打包按钮
+        self.pack_btn = QPushButton("开始打包文件")
+        self.pack_btn.setStyleSheet("""
+            QPushButton {
+                background-color: #4CAF50;
+                color: white;
+                border: none;
+                padding: 10px;
+                font-size: 14px;
+                font-weight: bold;
+                border-radius: 5px;
+            }
+            QPushButton:hover {
+                background-color: #45a049;
+            }
+            QPushButton:disabled {
+                background-color: #cccccc;
+                color: #666666;
+            }
+        """)
+        main_layout.addWidget(self.pack_btn)
+
+        # 4. 日志/状态显示区域
+        log_label = QLabel("操作日志:")
+        main_layout.addWidget(log_label)
+
+        self.log_text = QTextEdit()
+        self.log_text.setReadOnly(True)
+        self.log_text.setMaximumHeight(200)
+        self.log_text.setPlainText("准备就绪，请选择要打包的文件夹...")
+        main_layout.addWidget(self.log_text)
+
+        # 连接信号和槽
+        self.select_folder_btn.clicked.connect(self.select_folder)
+        self.pack_btn.clicked.connect(self.pack_files)
+
+    def select_folder(self):
+        """选择要打包的文件夹"""
+        folder = QFileDialog.getExistingDirectory(
+            self,
+            "选择要打包的文件夹",
+            "",
+            QFileDialog.ShowDirsOnly | QFileDialog.DontResolveSymlinks
+        )
+
+        if folder:
+            self.selected_folder = folder
+            self.folder_label.setText(folder)
+            self.folder_label.setStyleSheet("color: black; font-style: normal;")
+            self.log_text.append(f"已选择文件夹: {folder}")
+
+    def get_selected_format(self):
+        """获取选中的输出格式"""
+        if self.md_radio.isChecked():
+            return 'md'
+        elif self.txt_radio.isChecked():
+            return 'txt'
+        elif self.json_radio.isChecked():
+            return 'json'
+        return 'md'  # 默认值
+
+    def pack_files(self):
+        """打包文件的主要处理方法"""
+        # 检查是否选择了文件夹
+        if not self.selected_folder:
+            self.log_text.append("错误: 请先选择要打包的文件夹")
+            return
+
+        # 获取输出格式
+        output_format = self.get_selected_format()
+
+        # 获取文件扩展名
+        format_extensions = {
+            'md': '.md',
+            'txt': '.txt',
+            'json': '.json'
+        }
+        ext = format_extensions.get(output_format, '.txt')
+
+        # 选择保存位置
+        save_path, _ = QFileDialog.getSaveFileName(
+            self,
+            "保存打包文件",
+            f"context_package{ext}",
+            f"文件 (*{ext})"
+        )
+
+        if not save_path:
+            return  # 用户取消了保存
+
+        # 禁用打包按钮，防止重复点击
+        self.pack_btn.setEnabled(False)
+        self.pack_btn.setText("正在打包...")
+
+        # 创建并启动工作线程
+        self.worker = PackerWorker(self.selected_folder, save_path, output_format)
+
+        # 连接信号
+        self.worker.progress.connect(self.on_progress)
+        self.worker.finished.connect(self.on_finished)
+        self.worker.error.connect(self.on_error)
+
+        # 启动线程
+        self.worker.start()
+
+    def on_progress(self, message):
+        """处理进度信息"""
+        self.log_text.append(message)
+
+    def on_finished(self, message):
+        """处理完成信息"""
+        self.log_text.append(message)
+        self.log_text.append(f"输出格式: {self.get_selected_format().upper()}")
+
+        # 重新启用打包按钮
+        self.pack_btn.setEnabled(True)
+        self.pack_btn.setText("开始打包文件")
+
+        # 清理工作线程
+        self.worker = None
+
+    def on_error(self, error_message):
+        """处理错误信息"""
+        self.log_text.append(f"错误: {error_message}")
+        QMessageBox.critical(self, "错误", f"打包过程中发生错误:\n{error_message}")
+
+        # 重新启用打包按钮
+        self.pack_btn.setEnabled(True)
+        self.pack_btn.setText("开始打包文件")
+
+        # 清理工作线程
+        self.worker = None
+
+
+def main():
+    """启动GUI应用程序"""
+    app = QApplication(sys.argv)
+    
+    # 创建主窗口
+    window = MainWindow()
+    window.show()
+    
+    # 运行应用程序
+    sys.exit(app.exec())
+
+
+if __name__ == "__main__":
+    main()
+</file>
+
+<file path="LICENSE">
+MIT License
+
+Copyright (c) 2025 yiewker
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+</file>
+
+<file path="main.py">
+#!/usr/bin/env python3
+"""
+ContextPacker - 文件合并工具的主入口点
+支持命令行界面(CLI)和图形用户界面(GUI)
+"""
+
+import sys
+import click
+from context_packer.scanner import scan_files
+from context_packer.merger import merge_files
+
+
+@click.command()
+@click.argument('input_dir', type=click.Path(exists=True, file_okay=False, dir_okay=True), required=False)
+@click.option('--output', '-o', default='context_package.txt',
+              help='输出文件名 (默认: context_package.txt)')
+@click.option('--format', '-f', type=click.Choice(['md', 'txt', 'json']), default='md',
+              help='输出格式: md (Markdown), txt (纯文本), json (JSON) (默认: md)')
+@click.option('--gui', is_flag=True, help='启动图形用户界面')
+def main(input_dir, output, format, gui):
+    """
+    ContextPacker - 文件合并工具
+
+    将指定目录中的所有文本/代码文件合并成一个结构化的文件。
+
+    INPUT_DIR: 要扫描的输入目录路径 (可选，如果不提供则启动GUI)
+    """
+    # 如果指定了--gui标志或者没有提供输入目录，启动GUI
+    if gui or input_dir is None:
+        try:
+            from gui import main as gui_main
+            gui_main()
+        except ImportError as e:
+            click.echo(f"无法启动GUI: {e}", err=True)
+            click.echo("请确保已安装PySide6: pip install PySide6", err=True)
+            sys.exit(1)
+        return
+
+    # 命令行模式
+    try:
+        click.echo(f"正在扫描目录: {input_dir}")
+
+        # 扫描文件
+        file_paths = scan_files(input_dir)
+
+        if not file_paths:
+            click.echo("警告: 在指定目录中没有找到任何支持的文件")
+            return
+
+        click.echo(f"找到 {len(file_paths)} 个文件")
+
+        # 合并文件
+        click.echo("正在合并文件...")
+        merged_content = merge_files(file_paths, format, input_dir)
+
+        # 写入输出文件
+        with open(output, 'w', encoding='utf-8') as f:
+            f.write(merged_content)
+
+        click.echo(f"成功将 {len(file_paths)} 个文件合并到 {output}")
+        click.echo(f"输出格式: {format}")
+
+    except Exception as e:
+        click.echo(f"错误: {e}", err=True)
+        raise click.Abort()
+
+
+if __name__ == "__main__":
+    main()
+</file>
+
+<file path="README.md">
+# ContextPacker
+
+一个用于将多个文件合并成单一结构化文本文件的桌面应用程序，专为解决向大语言模型提交多个文件时的数量限制问题而设计。
+
+## 功能特性
+
+- **智能文件扫描**: 递归扫描目录，自动识别常见的代码和文本文件类型
+- **多种输出格式**: 支持 Markdown (.md)、纯文本 (.txt) 和 JSON (.json) 格式
+- **保持文件结构**: 在输出中保留原始文件的相对路径信息
+- **命令行界面**: 提供完整的CLI支持，方便自动化使用
+- **错误处理**: 智能处理编码问题和文件访问错误
+
+## 支持的文件类型
+
+- 代码文件: `.py`, `.java`, `.js`, `.ts`, `.c`, `.cpp`, `.h`, `.go`, `.rs`, `.php`, `.rb` 等
+- 配置文件: `.json`, `.xml`, `.yml`, `.yaml`, `.ini`, `.env` 等
+- 文档文件: `.txt`, `.md`, `.html`, `.css` 等
+- 脚本文件: `.sh`, `.dockerfile` 等
+
+## 安装
+
+1. 克隆或下载项目
+2. 安装依赖：
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+## 运行方式
+
+ContextPacker 提供两种使用方式：
+
+### 图形用户界面 (GUI)
+```bash
+# 直接启动GUI（推荐）
+python main.py
+
+# 或者明确指定GUI模式
+python main.py --gui
+```
+
+### 命令行界面 (CLI)
+```bash
+# 使用CLI模式
+python main.py <输入目录> [选项]
+```
+
+## 使用方法
+
+### 图形界面使用
+
+1. 启动应用程序：`python main.py`
+2. 点击"选择文件夹"按钮，选择要打包的目录
+3. 选择输出格式（Markdown、纯文本或JSON）
+4. 点击"开始打包文件"按钮
+5. 选择保存位置和文件名
+6. 等待处理完成，查看操作日志
+
+### 命令行使用
+
+基本用法：
+```bash
+python main.py <输入目录>
+```
+
+指定输出文件和格式：
+```bash
+python main.py <输入目录> --output 输出文件名 --format md
+```
+
+### 参数说明
+
+- `输入目录`: 要扫描的目录路径（可选，如果不提供则启动GUI）
+- `--output, -o`: 输出文件名（默认: context_package.txt）
+- `--format, -f`: 输出格式，可选 md/txt/json（默认: md）
+- `--gui`: 强制启动图形界面
+
+### 使用示例
+
+```bash
+# 启动图形界面
+python main.py
+python main.py --gui
+
+# 将当前目录的文件合并为Markdown格式
+python main.py . --output project.md --format md
+
+# 将指定目录合并为JSON格式
+python main.py /path/to/project --output data.json --format json
+
+# 使用默认设置
+python main.py /path/to/project
+```
+
+## 输出格式说明
+
+### Markdown格式 (.md)
+- 使用标题标记每个文件的路径
+- 代码内容包装在相应语言的代码块中
+- 适合人类阅读和在支持Markdown的平台上展示
+
+### 纯文本格式 (.txt)
+- 使用分隔符标记每个文件
+- 简单的文本格式，兼容性最好
+- 适合在任何文本编辑器中查看
+
+### JSON格式 (.json)
+- 结构化数据格式
+- 每个文件作为一个对象，包含路径和内容
+- 适合程序化处理和解析
+
+## 运行测试
+
+```bash
+python -m unittest tests.test_logic -v
+```
+
+## 项目结构
+
+```
+ContextPacker/
+├── context_packer/          # 主要源代码
+│   ├── __init__.py
+│   ├── scanner.py          # 文件扫描逻辑
+│   └── merger.py           # 文件合并逻辑
+├── tests/                  # 单元测试
+│   ├── __init__.py
+│   └── test_logic.py
+├── main.py                 # 主入口点（CLI/GUI）
+├── gui.py                  # 图形用户界面
+├── icon.png                # 应用程序图标
+├── requirements.txt        # 依赖列表
+└── README.md              # 项目文档
+```
+
+## 从源码构建
+
+### 安装打包工具
+
+```bash
+pip install pyinstaller
+```
+
+### 构建可执行文件
+
+使用以下命令将应用程序打包为单个可执行文件：
+
+```bash
+pyinstaller --onefile --windowed --icon=icon.png --name=ContextPacker main.py
+```
+
+参数说明：
+- `--onefile`: 打包为单个可执行文件
+- `--windowed`: 隐藏控制台窗口（适用于GUI应用）
+- `--icon=icon.png`: 设置应用程序图标
+- `--name=ContextPacker`: 设置可执行文件名称
+
+构建完成后，可执行文件将位于 `dist/` 目录中。
+
+### Windows 用户
+
+在Windows上，生成的可执行文件将是 `ContextPacker.exe`，可以直接双击运行。
+
+### 分发说明
+
+生成的可执行文件是完全独立的，用户无需安装Python或任何依赖即可运行。只需将 `ContextPacker.exe`（或相应平台的可执行文件）分发给用户即可。
+</file>
+
+<file path="release_notes.md">
+# ContextPacker v1.0.0 - Initial Release 🎉
+
+ContextPacker 是一个强大的文件合并工具，专为解决向大语言模型提交多个文件时的数量限制问题而设计。
+
+## ✨ 主要特性
+
+### 🖥️ 双界面支持
+- **图形用户界面 (GUI)**: 基于 PySide6 的现代化桌面应用
+- **命令行界面 (CLI)**: 完整的命令行支持，适合自动化使用
+
+### 📁 智能文件处理
+- 支持 30+ 种常见文件类型 (.py, .js, .java, .md, .txt, .json, .xml 等)
+- 递归目录扫描
+- 保持文件结构和相对路径信息
+
+### 📄 多格式输出
+- **Markdown (.md)**: 适合人类阅读，支持语法高亮
+- **纯文本 (.txt)**: 简单兼容的文本格式
+- **JSON (.json)**: 结构化数据，便于程序处理
+
+### 🚀 用户体验
+- 多线程处理，防止界面冻结
+- 实时进度反馈和操作日志
+- 完善的错误处理和用户提示
+- 现代化的用户界面设计
+
+## 📦 下载和使用
+
+### Windows 用户 (推荐)
+下载 `ContextPacker.exe` 文件，双击即可运行，无需安装 Python 或任何依赖。
+
+### 从源码运行
+```bash
+# 克隆仓库
+git clone https://github.com/yiewker/ContextPacker.git
+cd ContextPacker
+
+# 安装依赖
+pip install -r requirements.txt
+
+# 启动 GUI
+python main.py
+
+# 或使用 CLI
+python main.py <目录路径> --format md --output result.md
+```
+
+## 🛠️ 技术栈
+- **Python 3.11+**
+- **PySide6** - 现代化 GUI 框架
+- **Click** - 命令行界面
+- **PyInstaller** - 可执行文件打包
+
+## 📋 系统要求
+- Windows 10/11 (64-bit)
+- 或任何支持 Python 3.11+ 的系统
+
+## 🧪 测试覆盖
+项目包含完整的单元测试，确保代码质量和功能稳定性。
+
+## 🤝 贡献
+欢迎提交 Issue 和 Pull Request！
+
+## 📄 许可证
+MIT License
+
+---
+
+**首次发布** - 感谢使用 ContextPacker！如有问题或建议，请在 Issues 中反馈。
+</file>
+
+<file path="requirements.txt">
+click
+PySide6
+pyinstaller
+</file>
+
+<file path="setup_github.md">
+# GitHub 设置指南
+
+## 步骤 1: 创建 GitHub 仓库
+
+1. 访问 https://github.com/yiewker
+2. 点击 "New repository" 按钮
+3. 仓库名称设置为: `ContextPacker`
+4. 描述设置为: `A powerful file merging tool for LLM context preparation with GUI and CLI support`
+5. 选择 "Public" (公开仓库)
+6. **不要**勾选 "Add a README file"、"Add .gitignore" 或 "Choose a license"
+7. 点击 "Create repository"
+
+## 步骤 2: 推送代码到 GitHub
+
+创建仓库后，在命令行中运行：
+
+```bash
+git push -u origin main
+```
+
+## 步骤 3: 创建 Release
+
+### 方法 1: 通过 GitHub 网页界面
+
+1. 在你的仓库页面，点击右侧的 "Releases"
+2. 点击 "Create a new release"
+3. 填写以下信息：
+   - **Tag version**: `v1.0.0`
+   - **Release title**: `ContextPacker v1.0.0 - Initial Release`
+   - **Description**: 使用下面提供的发布说明
+4. 上传 `dist/ContextPacker.exe` 文件作为附件
+5. 点击 "Publish release"
+
+### 方法 2: 使用 GitHub CLI (如果已安装)
+
+```bash
+# 创建标签
+git tag -a v1.0.0 -m "ContextPacker v1.0.0 - Initial Release"
+git push origin v1.0.0
+
+# 创建 release (需要 GitHub CLI)
+gh release create v1.0.0 dist/ContextPacker.exe --title "ContextPacker v1.0.0 - Initial Release" --notes-file release_notes.md
+```
+
+## 发布说明模板
+
+```markdown
+# ContextPacker v1.0.0 - Initial Release 🎉
+
+ContextPacker 是一个强大的文件合并工具，专为解决向大语言模型提交多个文件时的数量限制问题而设计。
+
+## ✨ 主要特性
+
+### 🖥️ 双界面支持
+- **图形用户界面 (GUI)**: 基于 PySide6 的现代化桌面应用
+- **命令行界面 (CLI)**: 完整的命令行支持，适合自动化使用
+
+### 📁 智能文件处理
+- 支持 30+ 种常见文件类型 (.py, .js, .java, .md, .txt, .json, .xml 等)
+- 递归目录扫描
+- 保持文件结构和相对路径信息
+
+### 📄 多格式输出
+- **Markdown (.md)**: 适合人类阅读，支持语法高亮
+- **纯文本 (.txt)**: 简单兼容的文本格式
+- **JSON (.json)**: 结构化数据，便于程序处理
+
+### 🚀 用户体验
+- 多线程处理，防止界面冻结
+- 实时进度反馈和操作日志
+- 完善的错误处理和用户提示
+- 现代化的用户界面设计
+
+## 📦 下载和使用
+
+### Windows 用户 (推荐)
+下载 `ContextPacker.exe` 文件，双击即可运行，无需安装 Python 或任何依赖。
+
+### 从源码运行
+```bash
+# 克隆仓库
+git clone https://github.com/yiewker/ContextPacker.git
+cd ContextPacker
+
+# 安装依赖
+pip install -r requirements.txt
+
+# 启动 GUI
+python main.py
+
+# 或使用 CLI
+python main.py <目录路径> --format md --output result.md
+```
+
+## 🛠️ 技术栈
+- **Python 3.11+**
+- **PySide6** - 现代化 GUI 框架
+- **Click** - 命令行界面
+- **PyInstaller** - 可执行文件打包
+
+## 📋 系统要求
+- Windows 10/11 (64-bit)
+- 或任何支持 Python 3.11+ 的系统
+
+## 🧪 测试覆盖
+项目包含完整的单元测试，确保代码质量和功能稳定性。
+
+## 🤝 贡献
+欢迎提交 Issue 和 Pull Request！
+
+## 📄 许可证
+MIT License
+
+---
+
+**首次发布** - 感谢使用 ContextPacker！如有问题或建议，请在 Issues 中反馈。
+```
+
+## 步骤 4: 验证发布
+
+发布完成后：
+1. 检查 release 页面是否正确显示
+2. 下载并测试 ContextPacker.exe 文件
+3. 确认所有链接和描述都正确
+
+## 后续维护
+
+### 创建新版本的流程：
+1. 更新版本号和功能
+2. 运行测试: `python -m unittest tests.test_logic -v`
+3. 重新构建: `build.bat`
+4. 提交更改: `git add . && git commit -m "版本更新信息"`
+5. 创建新标签: `git tag -a v1.x.x -m "版本说明"`
+6. 推送: `git push origin main && git push origin v1.x.x`
+7. 在 GitHub 上创建新的 release
+</file>
+
+<file path="test_data/readme.md">
+# 测试项目
+
+这是一个用于测试ContextPacker的示例项目。
+
+## 功能
+
+- 文件合并
+- 多格式输出
+</file>
+
+<file path="test_data/sample.py">
+#!/usr/bin/env python3
+"""
+这是一个示例Python文件
+"""
+
+def hello_world():
+    print("Hello, World!")
+
+if __name__ == "__main__":
+    hello_world()
+</file>
+
+<file path="test_data/subdir/config.json">
+{
+  "name": "test-project",
+  "version": "1.0.0",
+  "description": "测试项目配置"
+}
+</file>
+
+<file path="tests/__init__.py">
+# 测试模块
+</file>
+
+<file path="tests/test_logic.py">
+"""
+ContextPacker 核心逻辑单元测试
+"""
+
+import unittest
+import tempfile
+import os
+import shutil
+import json
+from context_packer.scanner import scan_files
+from context_packer.merger import merge_files
+
+
+class TestScanner(unittest.TestCase):
+    """测试文件扫描器"""
+    
+    def setUp(self):
+        """设置测试环境"""
+        self.test_dir = tempfile.mkdtemp()
+        
+        # 创建测试文件结构
+        # 顶级文件
+        with open(os.path.join(self.test_dir, 'a.txt'), 'w', encoding='utf-8') as f:
+            f.write('这是文件a的内容')
+        
+        with open(os.path.join(self.test_dir, 'b.py'), 'w', encoding='utf-8') as f:
+            f.write('print("Hello from b.py")')
+        
+        # 创建子目录
+        subdir = os.path.join(self.test_dir, 'subdir')
+        os.makedirs(subdir)
+        
+        with open(os.path.join(subdir, 'c.md'), 'w', encoding='utf-8') as f:
+            f.write('# 这是markdown文件')
+        
+        # 不支持的文件类型
+        with open(os.path.join(self.test_dir, 'image.jpg'), 'wb') as f:
+            f.write(b'fake image data')
+        
+        # 空文件
+        with open(os.path.join(self.test_dir, 'empty.txt'), 'w', encoding='utf-8') as f:
+            pass
+    
+    def tearDown(self):
+        """清理测试环境"""
+        shutil.rmtree(self.test_dir)
+    
+    def test_scan_files_finds_all_supported_files(self):
+        """测试能正确找到所有支持的文件"""
+        files = scan_files(self.test_dir)
+        
+        # 应该找到4个文件：a.txt, b.py, c.md, empty.txt
+        self.assertEqual(len(files), 4)
+        
+        # 检查文件名
+        file_names = [os.path.basename(f) for f in files]
+        expected_files = ['a.txt', 'b.py', 'c.md', 'empty.txt']
+        
+        for expected_file in expected_files:
+            self.assertIn(expected_file, file_names)
+    
+    def test_scan_files_ignores_unsupported_files(self):
+        """测试忽略不支持的文件类型"""
+        files = scan_files(self.test_dir)
+        
+        # 不应该包含image.jpg
+        file_names = [os.path.basename(f) for f in files]
+        self.assertNotIn('image.jpg', file_names)
+    
+    def test_scan_files_with_empty_directory(self):
+        """测试空目录的行为"""
+        empty_dir = tempfile.mkdtemp()
+        try:
+            files = scan_files(empty_dir)
+            self.assertEqual(len(files), 0)
+        finally:
+            shutil.rmtree(empty_dir)
+    
+    def test_scan_files_with_invalid_path(self):
+        """测试无效路径抛出异常"""
+        with self.assertRaises(FileNotFoundError):
+            scan_files('/this/path/does/not/exist')
+
+
+class TestMerger(unittest.TestCase):
+    """测试文件合并器"""
+    
+    def setUp(self):
+        """设置测试环境"""
+        self.test_dir = tempfile.mkdtemp()
+        
+        # 创建测试文件
+        self.file1_path = os.path.join(self.test_dir, 'test1.py')
+        with open(self.file1_path, 'w', encoding='utf-8') as f:
+            f.write('print("Hello World")')
+        
+        self.file2_path = os.path.join(self.test_dir, 'test2.txt')
+        with open(self.file2_path, 'w', encoding='utf-8') as f:
+            f.write('这是一个文本文件')
+        
+        self.file_paths = [self.file1_path, self.file2_path]
+    
+    def tearDown(self):
+        """清理测试环境"""
+        shutil.rmtree(self.test_dir)
+    
+    def test_merge_files_markdown_format(self):
+        """测试Markdown格式输出"""
+        result = merge_files(self.file_paths, 'md', self.test_dir)
+        
+        # 检查是否包含标题
+        self.assertIn('# ContextPacker 文件合并结果', result)
+        
+        # 检查是否包含文件路径作为标题
+        self.assertIn('## test1.py', result)
+        self.assertIn('## test2.txt', result)
+        
+        # 检查是否包含代码块
+        self.assertIn('```python', result)
+        self.assertIn('```text', result)
+        
+        # 检查是否包含文件内容
+        self.assertIn('print("Hello World")', result)
+        self.assertIn('这是一个文本文件', result)
+    
+    def test_merge_files_text_format(self):
+        """测试纯文本格式输出"""
+        result = merge_files(self.file_paths, 'txt', self.test_dir)
+        
+        # 检查是否包含标题
+        self.assertIn('ContextPacker 文件合并结果', result)
+        
+        # 检查是否包含文件分隔符
+        self.assertIn('--- FILE: test1.py ---', result)
+        self.assertIn('--- FILE: test2.txt ---', result)
+        
+        # 检查是否包含文件内容
+        self.assertIn('print("Hello World")', result)
+        self.assertIn('这是一个文本文件', result)
+    
+    def test_merge_files_json_format(self):
+        """测试JSON格式输出"""
+        result = merge_files(self.file_paths, 'json', self.test_dir)
+        
+        # 解析JSON
+        data = json.loads(result)
+        
+        # 检查结构
+        self.assertIsInstance(data, list)
+        self.assertEqual(len(data), 2)
+        
+        # 检查第一个文件
+        file1_data = data[0]
+        self.assertEqual(file1_data['path'], 'test1.py')
+        self.assertEqual(file1_data['content'], 'print("Hello World")')
+        
+        # 检查第二个文件
+        file2_data = data[1]
+        self.assertEqual(file2_data['path'], 'test2.txt')
+        self.assertEqual(file2_data['content'], '这是一个文本文件')
+
+
+if __name__ == '__main__':
+    unittest.main()
+</file>
+
+<file path=".gitignore">
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Test outputs
+test_output.*
+cli_test.*
+self_test.*
+
+# Keep the executable for release
+!dist/ContextPacker.exe
+</file>
+
+</files>
